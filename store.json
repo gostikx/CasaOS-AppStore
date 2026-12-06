@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "store_id": "dev-app-store",
+  "name": "CasaOS AppStore",
+  "description": "Пользовательский магазин приложений для CasaOS/ZimaOS с коллекцией программ для самостоятельного хостинга.",
+  "maintainer": "gostikx",
+  "url": "https://github.com/gostikx/CasaOS-AppStore"
+}
